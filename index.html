@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A1 Answering - Professional Virtual Receptionist & Assistant Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">A1 Answering</a>
+                <div class="nav-links">
+                    <a href="#services">Services</a>
+                    <a href="#features">Features</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#" class="cta-button" onclick="showPriceModal(); return false;">Get Started</a>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="hero-content">
+                    <h1>
+                        <span class="hero-title-line">Never Miss Another</span>
+                        <span class="hero-title-line">
+                            <span class="highlight-text typewriter" id="typewriter-text">Call</span>
+                        </span>
+                    </h1>
+                    <p class="hero-subtitle">Professional virtual receptionist and assistant services without the cost of hiring in-house staff. With A1 Answering, you get reliable, 24/7 support that represents your business.</p>
+                <div class="hero-cta">
+                    <a href="#" class="primary-button hero-primary-button" onclick="showPriceModal(); return false;">
+                        Get Started
+                    </a>
+                </div>
+                </div>
+                <div class="hero-image">
+                    <div class="phone-orbits">
+                        <div class="orbit-dot orbit-dot-1"></div>
+                        <div class="orbit-dot orbit-dot-2"></div>
+                        <div class="orbit-dot orbit-dot-3"></div>
+                    </div>
+                    <img src="phone.svg" alt="Virtual Receptionist Phone" class="animated-phone" />
+                    <div class="chat-bubbles-container">
+                        <!-- Call -->
+                        <div class="chat-bubble chat-bubble-1 active" data-word="Call">
+                            <div class="chat-bubble-content">
+                                <p>Your 3PM call with John is confirmed</p>
+                            </div>
+                        </div>
+                        <!-- Client -->
+                        <div class="chat-bubble chat-bubble-2" data-word="Client">
+                            <div class="chat-bubble-content">
+                                <p>New client intake form received</p>
+                            </div>
+                        </div>
+                        <!-- Meeting -->
+                        <div class="chat-bubble chat-bubble-3" data-word="Meeting">
+                            <div class="chat-bubble-content">
+                                <p>Team meeting scheduled for 2PM today</p>
+                            </div>
+                        </div>
+                        <!-- Lead -->
+                        <div class="chat-bubble chat-bubble-4" data-word="Lead">
+                            <div class="chat-bubble-content">
+                                <p>Hot lead from website needs callback</p>
+                            </div>
+                        </div>
+                        <!-- Opportunity -->
+                        <div class="chat-bubble chat-bubble-5" data-word="Opportunity">
+                            <div class="chat-bubble-content">
+                                <p>New partnership opportunity awaiting</p>
+                            </div>
+                        </div>
+                        <!-- Customer -->
+                        <div class="chat-bubble chat-bubble-6" data-word="Customer">
+                            <div class="chat-bubble-content">
+                                <p>VIP customer requesting urgent support</p>
+                            </div>
+                        </div>
+                        <!-- Appointment -->
+                        <div class="chat-bubble chat-bubble-7" data-word="Appointment">
+                            <div class="chat-bubble-content">
+                                <p>Tomorrow's appointment confirmed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,40 C480,120 960,0 1440,80 L1440,120 L0,120 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Does a Virtual Assistant Do?</h2>
+                <p>Our professional virtual assistants handle your administrative tasks, manage communications, and streamline daily operations. With A1 Answering's dedicated support, you can focus on what matters most - growing your business and achieving your goals.</p>
+                <a href="services.html" class="primary-button services-button">Learn More</a>
+            </div>
+            <div class="services-grid-new">
+                <div class="service-item">
+                    <div class="service-icon-new">
+                        <img src="icons/Calendar.svg" alt="Calendar" class="icon-svg">
+                    </div>
+                    <div class="service-content">
+                        <h3>Calendar Management</h3>
+                        <p>Manage complex personal and team calendars, and coordinate times for team meetings.</p>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon-new">
+                        <img src="icons/Email.svg" alt="Email" class="icon-svg">
+                    </div>
+                    <div class="service-content">
+                        <h3>Email and Response Management</h3>
+                        <p>Let your assistant manage emails, conduct follow-ups, forward important and urgent emails.</p>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon-new">
+                        <img src="icons/Research.svg" alt="Research" class="icon-svg">
+                    </div>
+                    <div class="service-content">
+                        <h3>Basic research and reports</h3>
+                        <p>Gather data from different platforms and produce reports and insights as required.</p>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon-new">
+                        <img src="icons/Order.svg" alt="Order" class="icon-svg">
+                    </div>
+                    <div class="service-content">
+                        <h3>Order products and supplies</h3>
+                        <p>Take care of miscellaneous needs such as ordering office supplies, furniture, team lunch, etc.</p>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon-new">
+                        <img src="icons/Calls.svg" alt="Calls" class="icon-svg">
+                    </div>
+                    <div class="service-content">
+                        <h3>Receive Your Calls</h3>
+                        <p>Your assistant can handle your phone calls, take notes, and attend/route them as required.</p>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon-new">
+                        <img src="icons/CRM.svg" alt="CRM" class="icon-svg">
+                    </div>
+                    <div class="service-content">
+                        <h3>Handle CRM tools</h3>
+                        <p>Your assistant can input and update records and collect information for your CRM tools.</p>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon-new">
+                        <img src="icons/time.svg" alt="Travel" class="icon-svg">
+                    </div>
+                    <div class="service-content">
+                        <h3>Make travel arrangements</h3>
+                        <p>Wing Assistant prepares itineraries for company executives, books hotels and cars, and more.</p>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon-new">
+                        <img src="icons/Expenses.svg" alt="Expenses" class="icon-svg">
+                    </div>
+                    <div class="service-content">
+                        <h3>Track expenses and invoices</h3>
+                        <p>Creates or sends statements or invoices, track payments, and record company expenses.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="features-wave-top">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,40 C480,120 960,0 1440,80 L1440,0 L0,0 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose A1</h2>
+                <p>Professional communication solutions that grow with you. We're your dedicated partner, representing your business with the same care you would. Our team becomes an extension of your office, delivering personalized service that turns first-time callers into loyal customers.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <img src="icons/team.svg" alt="Team">
+                    </div>
+                    <h4>Dedicated Teams</h4>
+                    <p>5-7 representatives trained exclusively for your business needs and protocols</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <img src="icons/money.svg" alt="Money">
+                    </div>
+                    <h4>Save $40,000+</h4>
+                    <p>Reduce costs by over $40,000 annually compared to hiring in-house staff</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <img src="icons/chart.svg" alt="Chart">
+                    </div>
+                    <h4>Flexible Plans</h4>
+                    <p>Month-to-month pricing with no contracts or hidden fees</p>
+                </div>
+            </div>
+            <div class="features-additional">
+                <div class="features-testimonial">
+                    <div class="testimonial-container">
+                        <p class="testimonial-quote" id="testimonial-quote">"Switching to A1 Answering was the best decision for our law firm. We've reclaimed 15+ hours per week and haven't missed a single client opportunity since."</p>
+                        <p class="testimonial-author" id="testimonial-author">- Sarah Chen, Managing Partner at Chen & Associates</p>
+                    </div>
+                    <div class="testimonial-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                        <span class="dot" data-index="3"></span>
+                        <span class="dot" data-index="4"></span>
+                        <span class="dot" data-index="5"></span>
+                        <span class="dot" data-index="6"></span>
+                        <span class="dot" data-index="7"></span>
+                        <span class="dot" data-index="8"></span>
+                        <span class="dot" data-index="9"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="features-wave-bottom">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,80 C480,0 960,120 1440,40 L1440,120 L0,120 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+    </section>
+
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Simple, Transparent Pricing</h2>
+                <p>Choose the plan that fits your business needs</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="plan-name">100 Plan</div>
+                    <div class="plan-price">
+                        <span class="price">$169</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <div class="plan-details">
+                        <p class="minutes-included">100 minutes included</p>
+                        <p class="overage-rate">$1.70 per additional minute</p>
+                    </div>
+                    <ul class="plan-features">
+                        <li>✓ Dedicated team of agents</li>
+                        <li>✓ Custom call scripts</li>
+                        <li>✓ All integrations included</li>
+                        <li>✓ Real-time message delivery</li>
+                    </ul>
+                    <a href="get-started.html?plan=100" class="primary-button">Get Started</a>
+                </div>
+                
+                <div class="pricing-card featured">
+                    <div class="popular-label">Most Popular</div>
+                    <div class="plan-name">250 Plan</div>
+                    <div class="plan-price">
+                        <span class="price">$369</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <div class="plan-details">
+                        <p class="minutes-included">250 minutes included</p>
+                        <p class="overage-rate">$1.60 per additional minute</p>
+                    </div>
+                    <ul class="plan-features">
+                        <li>✓ Dedicated team of agents</li>
+                        <li>✓ Custom call scripts</li>
+                        <li>✓ All integrations included</li>
+                        <li>✓ Real-time message delivery</li>
+                        <li>✓ Priority support</li>
+                    </ul>
+                    <a href="get-started.html?plan=250" class="primary-button">Get Started</a>
+                </div>
+                
+                <div class="pricing-card">
+                    <div class="plan-name">500 Plan</div>
+                    <div class="plan-price">
+                        <span class="price">$649</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <div class="plan-details">
+                        <p class="minutes-included">500 minutes included</p>
+                        <p class="overage-rate">$1.50 per additional minute</p>
+                    </div>
+                    <ul class="plan-features">
+                        <li>✓ Dedicated team of agents</li>
+                        <li>✓ Custom call scripts</li>
+                        <li>✓ All integrations included</li>
+                        <li>✓ Real-time message delivery</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Advanced analytics</li>
+                        <li>✓ Dedicated account manager</li>
+                    </ul>
+                    <a href="get-started.html?plan=500" class="primary-button">Get Started</a>
+                </div>
+            </div>
+            <div class="pricing-footer">
+                <p>All plans include: No setup fees • No long-term contracts</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Email Capture Section -->
+    <section id="email-capture" class="cta-section">
+        <div class="cta-wave-top">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,80 C480,0 960,120 1440,40 L1440,0 L0,0 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Business?</h2>
+                <p>Join thousands of businesses that trust A1 Answering to handle their calls and administrative tasks.</p>
+                <div class="email-capture-form">
+                    <form class="newsletter-form" action="get-started.html" method="GET">
+                        <div class="form-input-group">
+                            <input type="email" name="email" id="homepage-email" placeholder="Enter your business email" required>
+                            <button type="button" class="primary-button capture-button" onclick="handleHomepageGetStarted()">Get Started</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>A1 Answering</h3>
+                    <p>Professional virtual receptionist and assistant services across North America.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="legal.html">Legal & FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Get in Touch</h4>
+                    <p>Ready to improve your customer communication?</p>
+                    <a href="contact.html" class="footer-cta">Contact Us Today</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 A1 Answering. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Price Selection Modal -->
+    <div id="priceModal" class="price-modal">
+        <div class="price-modal-content">
+            <div class="price-modal-header">
+                <h2>Choose Your Plan</h2>
+                <span class="price-modal-close">&times;</span>
+            </div>
+            <div class="price-modal-body">
+                <div class="modal-pricing-grid">
+                    <div class="modal-pricing-card" data-plan="100">
+                        <div class="modal-plan-name">100 Plan</div>
+                        <div class="modal-plan-price">
+                            <span class="modal-price">$169</span>
+                            <span class="modal-period">/month</span>
+                        </div>
+                        <div class="modal-plan-details">
+                            <p>100 minutes included</p>
+                            <p>$1.70 per additional minute</p>
+                        </div>
+                        <button class="modal-select-button" data-plan="100">Select Plan</button>
+                    </div>
+                    
+                    <div class="modal-pricing-card featured" data-plan="250">
+                        <div class="modal-popular-label">Most Popular</div>
+                        <div class="modal-plan-name">250 Plan</div>
+                        <div class="modal-plan-price">
+                            <span class="modal-price">$369</span>
+                            <span class="modal-period">/month</span>
+                        </div>
+                        <div class="modal-plan-details">
+                            <p>250 minutes included</p>
+                            <p>$1.60 per additional minute</p>
+                        </div>
+                        <button class="modal-select-button" data-plan="250">Select Plan</button>
+                    </div>
+                    
+                    <div class="modal-pricing-card" data-plan="500">
+                        <div class="modal-plan-name">500 Plan</div>
+                        <div class="modal-plan-price">
+                            <span class="modal-price">$649</span>
+                            <span class="modal-period">/month</span>
+                        </div>
+                        <div class="modal-plan-details">
+                            <p>500 minutes included</p>
+                            <p>$1.50 per additional minute</p>
+                        </div>
+                        <button class="modal-select-button" data-plan="500">Select Plan</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - A1 Answering</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">A1 Answering</a>
+                <div class="nav-links">
+                    <a href="index.html#services">Services</a>
+                    <a href="index.html#features">Features</a>
+                    <a href="index.html#pricing">Pricing</a>
+                    <a href="#" class="cta-button" onclick="showPriceModal(); return false;">Get Started</a>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1>Get in Touch</h1>
+            <p>Have questions? We're here to help you find the perfect solution for your business.</p>
+        </div>
+        <div class="contact-hero-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,40 C480,120 960,0 1440,80 L1440,120 L0,120 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-content">
+        <div class="container">
+            <!-- Company Contact Details -->
+            <div class="contact-details-section">
+                <div class="contact-info-grid">
+                    <div class="contact-detail-card">
+                        <div class="contact-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="url(#grad-phone)"/>
+                                <defs>
+                                    <linearGradient id="grad-phone" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#1B7FFB;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#42FAF5;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3>Phone</h3>
+                        <p class="contact-value">(555) 123-4567</p>
+                        <p class="contact-description">Call us for immediate assistance</p>
+                    </div>
+                    
+                    <div class="contact-detail-card">
+                        <div class="contact-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="url(#grad-email)"/>
+                                <defs>
+                                    <linearGradient id="grad-email" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#1B7FFB;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#42FAF5;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3>Email</h3>
+                        <p class="contact-value">hello@a1answering.com</p>
+                        <p class="contact-description">Send us an email anytime</p>
+                    </div>
+                    
+                    <div class="contact-detail-card">
+                        <div class="contact-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="url(#grad-location)"/>
+                                <defs>
+                                    <linearGradient id="grad-location" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#1B7FFB;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#42FAF5;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3>Office</h3>
+                        <p class="contact-value">123 Business Avenue<br>Suite 100<br>Toronto, ON M5V 3A1</p>
+                        <p class="contact-description">Visit our headquarters</p>
+                    </div>
+                    
+                    <div class="contact-detail-card">
+                        <div class="contact-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z" fill="url(#grad-clock)"/>
+                                <path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z" fill="url(#grad-clock)"/>
+                                <defs>
+                                    <linearGradient id="grad-clock" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#1B7FFB;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#42FAF5;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h3>Business Hours</h3>
+                        <div class="hours-compact">
+                            <p class="contact-value">Mon-Fri: 9:00 AM - 6:00 PM EST</p>
+                            <p class="contact-value">Sat: 10:00 AM - 4:00 PM EST</p>
+                            <p class="contact-value">Sun: Closed</p>
+                        </div>
+                        <p class="contact-description">24/7 support for existing customers</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Get Started Section -->
+            <div class="contact-cta-section">
+                <div class="contact-cta-card">
+                    <h2>Ready to Get Started?</h2>
+                    <p>Join thousands of businesses that trust A1 Answering to handle their calls and administrative tasks.</p>
+                    <div class="email-capture-form">
+                        <form class="newsletter-form" action="get-started.html" method="GET">
+                            <div class="form-input-group">
+                                <input type="email" name="email" id="contact-email" placeholder="Enter your business email" required>
+                                <button type="button" class="primary-button capture-button" onclick="handleContactGetStarted()">Get Started</button>
+                            </div>
+                        </form>
+                    </div>
+                    <p class="contact-cta-note">Get started today - no credit card required</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>A1 Answering</h3>
+                    <p>Professional virtual receptionist and assistant services across North America.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="index.html#features">Features</a></li>
+                        <li><a href="index.html#pricing">Pricing</a></li>
+                        <li><a href="legal.html">Legal & FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Get in Touch</h4>
+                    <p>Ready to improve your customer communication?</p>
+                    <a href="#" class="footer-cta" onclick="showPriceModal(); return false;">Get Started</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 A1 Answering. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Price Selection Modal -->
+    <div id="priceModal" class="price-modal">
+        <div class="price-modal-content">
+            <div class="price-modal-header">
+                <h2>Choose Your Plan</h2>
+                <span class="price-modal-close">&times;</span>
+            </div>
+            <div class="price-modal-body">
+                <div class="modal-pricing-grid">
+                    <div class="modal-pricing-card" data-plan="100">
+                        <div class="modal-plan-name">100 Plan</div>
+                        <div class="modal-plan-price">
+                            <span class="modal-price">$169</span>
+                            <span class="modal-period">/month</span>
+                        </div>
+                        <div class="modal-plan-details">
+                            <p>100 minutes included</p>
+                            <p>$1.70 per additional minute</p>
+                        </div>
+                        <button class="modal-select-button" data-plan="100">Select Plan</button>
+                    </div>
+                    
+                    <div class="modal-pricing-card featured" data-plan="250">
+                        <div class="modal-popular-label">Most Popular</div>
+                        <div class="modal-plan-name">250 Plan</div>
+                        <div class="modal-plan-price">
+                            <span class="modal-price">$369</span>
+                            <span class="modal-period">/month</span>
+                        </div>
+                        <div class="modal-plan-details">
+                            <p>250 minutes included</p>
+                            <p>$1.60 per additional minute</p>
+                        </div>
+                        <button class="modal-select-button" data-plan="250">Select Plan</button>
+                    </div>
+                    
+                    <div class="modal-pricing-card" data-plan="500">
+                        <div class="modal-plan-name">500 Plan</div>
+                        <div class="modal-plan-price">
+                            <span class="modal-price">$649</span>
+                            <span class="modal-period">/month</span>
+                        </div>
+                        <div class="modal-plan-details">
+                            <p>500 minutes included</p>
+                            <p>$1.50 per additional minute</p>
+                        </div>
+                        <button class="modal-select-button" data-plan="500">Select Plan</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
